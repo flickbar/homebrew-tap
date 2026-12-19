@@ -1,6 +1,6 @@
 cask "flickbar" do
-  version "1.3.0"
-  sha256 "23469587026b7ebff68b9d5dd743a87cd76662d41ff2e1e77189fc0f64701079"
+  version "1.3.1"
+  sha256 "e6a0413deb7ba14cbcb7f6f170fdecfa226576cf3ff70f773bba8650360fdbdc"
 
   url "https://github.com/flickbar/flickbar/releases/download/v#{version}/Flickbar-#{version}.zip"
   name "Flickbar"
